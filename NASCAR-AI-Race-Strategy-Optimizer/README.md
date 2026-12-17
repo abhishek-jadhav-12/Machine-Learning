@@ -21,9 +21,9 @@ Predict NASCAR race finishing positions using Machine Learning and receive AI-po
 
 🚀 **Live Application**
 
-> **Coming Soon...**
+👉 **[Launch NASCAR AI Race Strategy Optimizer](https://nascar-ai-race-strategy-optimizer.streamlit.app/)**
 
-The application will be deployed on **Streamlit Community Cloud**.
+Deployed on **Streamlit Community Cloud**.
 
 ---
 
@@ -325,13 +325,13 @@ It displays:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/abhishek-jadhav-12/NASCAR-AI-Race-Strategy-Optimizer.git
+git clone https://github.com/abhishek-jadhav-12/Machine-Learning.git
 ```
 
 ### Navigate to the project directory
 
 ```bash
-cd NASCAR-AI-Race-Strategy-Optimizer
+cd Machine-Learning/NASCAR-AI-Race-Strategy-Optimizer
 ```
 
 ### Install dependencies
