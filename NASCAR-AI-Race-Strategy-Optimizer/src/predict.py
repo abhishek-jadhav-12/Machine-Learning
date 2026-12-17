@@ -1,26 +1,23 @@
+from functools import lru_cache
+from pathlib import Path
+
 import joblib
 import pandas as pd
-from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 MODEL_PATH = PROJECT_ROOT / "models"
 
+@lru_cache(maxsize=1)
 def load_model():
+    """Load and cache the trained best regression model."""
+    return joblib.load(MODEL_PATH / "best_model.pkl")
 
-    model = joblib.load(
-        MODEL_PATH / "best_model.pkl"
-    )
 
-    return model
-
+@lru_cache(maxsize=1)
 def load_preprocessor():
-
-    preprocessor = joblib.load(
-        MODEL_PATH / "preprocessor.pkl"
-    )
-
-    return preprocessor
+    """Load and cache the fitted feature preprocessor."""
+    return joblib.load(MODEL_PATH / "preprocessor.pkl")
 
 def predict_finish(input_df):
 

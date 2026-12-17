@@ -186,6 +186,8 @@ def train_models(X_train, y_train):
 
     "Random Forest": RandomForestRegressor(
         n_estimators=50,
+        max_depth=25,
+        min_samples_leaf=3,
         random_state=42,
         n_jobs=-1
     ),
@@ -306,11 +308,9 @@ def save_all_models(models):
 def save_best_model(model):
 
     joblib.dump(
-
         model,
-
-        MODEL_PATH / "best_model.pkl"
-
+        MODEL_PATH / "best_model.pkl",
+        compress=3
     )
 
     print("Best model saved.")
@@ -335,7 +335,8 @@ def save_preprocessor(preprocessor):
 
     joblib.dump(
         preprocessor,
-        MODEL_PATH / "preprocessor.pkl"
+        MODEL_PATH / "preprocessor.pkl",
+        compress=3
     )
 
     print("Preprocessor saved.")

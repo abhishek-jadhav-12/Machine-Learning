@@ -1,6 +1,12 @@
-import streamlit as st
-import pandas as pd
+import sys
 from pathlib import Path
+
+import pandas as pd
+import streamlit as st
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.predict import predict_finish
 from src.strategy_engine import generate_strategy
@@ -39,12 +45,6 @@ Machine Learning Powered Race Prediction & Strategy Analysis
 """, unsafe_allow_html=True)
 
 
-PROJECT_ROOT = Path(__file__).resolve().parent
-
-BANNER = PROJECT_ROOT / "assets" / "banner.jpg"
-
-
-
 DATA_PATH = (
     PROJECT_ROOT
     / "data"
@@ -52,7 +52,14 @@ DATA_PATH = (
     / "feature_engineered.parquet"
 )
 
-df = pd.read_parquet(DATA_PATH)
+
+@st.cache_data
+def load_race_data(path: Path) -> pd.DataFrame:
+    """Load and cache the feature-engineered NASCAR dataset."""
+    return pd.read_parquet(path)
+
+
+df = load_race_data(DATA_PATH)
 
 
 st.markdown(
@@ -65,7 +72,8 @@ st.markdown(
 
 BANNER_PATH = PROJECT_ROOT / "assets" / "banner.png"
 
-st.sidebar.image("assets/banner.png", width=250)
+if BANNER_PATH.exists():
+    st.sidebar.image(str(BANNER_PATH), width=250)
 
 st.sidebar.markdown("---")
 
@@ -348,7 +356,7 @@ if predict_button:
 
         st.subheader("⭐ Feature Importance")
 
-        st.image(str(feature_path), use_container_width=True)
+        st.image(str(feature_path), width="stretch")
 
     # ----------------------------------
     # Model Performance
