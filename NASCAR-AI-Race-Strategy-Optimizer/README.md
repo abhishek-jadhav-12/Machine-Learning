@@ -380,6 +380,13 @@ Machine Learning Enthusiast | Python Developer | Data Science Enthusiast
 - CatBoost
 - Git & GitHub
 
+🤝 Contributors
+
+Abhishek Jadhav – Project Developer – [GitHub](https://github.com/abhishek-jadhav-12)
+
+Jyoti Pawar – Project Contributor – [GitHub](https://github.com/jyotimaheshpawar22)
+
+
 ---
 
 # ⭐ Support

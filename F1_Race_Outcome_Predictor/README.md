@@ -6,7 +6,7 @@ A Machine Learning-powered web application that predicts whether a Formula 1 dri
 
 🌐 Live Demo
 
-🚀 Coming Soon...
+🔗 **Live Application:** (https://f1-race-outcome-predictor.streamlit.app/)
 
 ---
 
@@ -207,6 +207,12 @@ Then display them here using Markdown.
 GitHub: https://github.com/abhishek-jadhav-12 
 
 LinkedIn: https://www.linkedin.com/in/abhishek-s-jadhav
+
+🤝 Contributors
+
+Abhishek Jadhav – Project Developer – [GitHub](https://github.com/abhishek-jadhav-12)
+
+Jyoti Pawar – Project Contributor – [GitHub](https://github.com/jyotimaheshpawar22)
 
 ---
 
