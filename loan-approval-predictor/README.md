@@ -247,7 +247,12 @@ GitHub: https://github.com/abhishek-jadhav-12 
 
 LinkedIn: https://www.linkedin.com/in/abhishek-s-jadhav
 
-cd
+🤝 Contributors
+
+Abhishek Jadhav – Project Developer – [GitHub](https://github.com/abhishek-jadhav-12)
+
+Jyoti Pawar – Project Contributor – [GitHub](https://github.com/jyotimaheshpawar22-gif)
+
 
 ---
 
